@@ -37,8 +37,3 @@ I build responsive React & Next.js interfaces and connect them to reliable APIs,
 - **CMS:** WordPress, Drupal
 - **Cloud & Performance:** AWS Cloud Foundations, Lighthouse, PageSpeed Insights, Core Web Vitals
 
----
-
-### 📊 GitHub Stats
-
-![Sujal's GitHub stats](https://github-readme-stats.vercel.app/api?username=sujalranatech&show_icons=true&theme=radical&hide_border=true)
